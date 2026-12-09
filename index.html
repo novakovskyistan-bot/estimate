@@ -660,6 +660,7 @@ $('pdf').onclick=async()=>{const msg=$('msg');
   catch(e){msg.textContent='PDF was not saved: '+(e&&e.message||e)}
   finally{host.remove()}};
 renderForm();upd();
+(()=>{const q=new URLSearchParams(location.search).get('load');if(!q||!/^[\w-]+$/.test(q))return;fetch('presets/'+q+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.f){$('msg').textContent='Estimate not found: '+q;return}S=Object.assign(fresh(),j);save();history.replaceState(null,'',location.pathname);renderForm();upd();$('msg').textContent='Estimate loaded: '+(S.f.name||q)}).catch(()=>{$('msg').textContent='Could not load the estimate. Check the connection.'})})();
 }
 </script>
 </body>

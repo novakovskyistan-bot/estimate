@@ -1,0 +1,271 @@
+{
+ "f": {
+  "project": "Basement bathroom renovation",
+  "name": "Ammar",
+  "city": "Mississauga",
+  "date": "Dec 8, 2026",
+  "summary": "Complete new basement bathroom, about 6 x 5 ft. Everything is removed and replaced with new, including a custom tiled shower.",
+  "notinc": "Permits, if required (confirmed at the site visit)\nMoving fixtures to new locations\nWork outside the bathroom\nExtra work found after demolition, unless approved in writing\nMould or asbestos removal",
+  "reserve": "1580"
+ },
+ "on": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "8": true,
+  "9": true,
+  "11": true,
+  "12": true,
+  "13": true,
+  "16": true,
+  "17": true,
+  "18": true
+ },
+ "items": {
+  "1": [
+   [
+    "Disposal bin",
+    "1",
+    "job",
+    "325",
+    "Material"
+   ]
+  ],
+  "2": [
+   [
+    "Remove shower stall, toilet, sink, stone wall, framing and ceiling",
+    "1",
+    "job",
+    "800",
+    "Labour"
+   ]
+  ],
+  "3": [
+   [
+    "New wall framing",
+    "1",
+    "job",
+    "420",
+    "Labour"
+   ],
+   [
+    "Framing lumber",
+    "1",
+    "job",
+    "240",
+    "Material"
+   ]
+  ],
+  "8": [
+   [
+    "New supply and drain rough-in, connect fixtures (licensed plumber)",
+    "1",
+    "job",
+    "2250",
+    "Labour"
+   ]
+  ],
+  "9": [
+   [
+    "Lighting and GFCI outlet (licensed electrician)",
+    "6",
+    "hour",
+    "150",
+    "Labour"
+   ],
+   [
+    "Exhaust fan vented outside",
+    "1",
+    "job",
+    "140",
+    "Labour"
+   ],
+   [
+    "Electrical materials and fan",
+    "1",
+    "job",
+    "252",
+    "Material"
+   ]
+  ],
+  "11": [
+   [
+    "Rigid foam insulation on block walls, vapour barrier",
+    "1",
+    "job",
+    "280",
+    "Labour"
+   ],
+   [
+    "Rigid foam, vapour barrier, sealing",
+    "1",
+    "job",
+    "300",
+    "Material"
+   ]
+  ],
+  "12": [
+   [
+    "Moisture-resistant drywall, walls and ceiling",
+    "1",
+    "job",
+    "840",
+    "Labour"
+   ],
+   [
+    "Bulkhead around ducts",
+    "1",
+    "job",
+    "280",
+    "Labour"
+   ],
+   [
+    "Drywall, tape, mud, bulkhead materials",
+    "1",
+    "job",
+    "336",
+    "Material"
+   ]
+  ],
+  "13": [
+   [
+    "Shower waterproofing system",
+    "1",
+    "job",
+    "1750",
+    "Labour"
+   ],
+   [
+    "Floor tile",
+    "30",
+    "sq ft",
+    "12",
+    "Labour"
+   ],
+   [
+    "Shower wall tile",
+    "42",
+    "sq ft",
+    "15",
+    "Labour"
+   ],
+   [
+    "Mosaic shower floor add-on",
+    "9",
+    "sq ft",
+    "5",
+    "Labour"
+   ],
+   [
+    "Shower niche",
+    "1",
+    "each",
+    "210",
+    "Labour"
+   ],
+   [
+    "Install vanity, toilet, faucets",
+    "1",
+    "job",
+    "210",
+    "Labour"
+   ],
+   [
+    "Tile, up to $7.50/sq ft",
+    "81",
+    "sq ft",
+    "9",
+    "Material"
+   ],
+   [
+    "Thinset, grout, membranes",
+    "1",
+    "job",
+    "345.6",
+    "Material"
+   ]
+  ],
+  "16": [
+   [
+    "Install new door and trim",
+    "1",
+    "job",
+    "140",
+    "Labour"
+   ],
+   [
+    "Door and trim",
+    "1",
+    "job",
+    "300",
+    "Material"
+   ]
+  ],
+  "17": [
+   [
+    "Paint walls, ceiling, door",
+    "1",
+    "job",
+    "420",
+    "Labour"
+   ],
+   [
+    "Paint and primer",
+    "1",
+    "job",
+    "144",
+    "Material"
+   ]
+  ],
+  "18": [
+   [
+    "Design and selection meetings",
+    "3",
+    "hour",
+    "70",
+    "Labour"
+   ]
+  ]
+ },
+ "inc": {
+  "1": "Disposal bin, floor and entry protection.",
+  "2": "Everything old is removed and hauled away. Nothing stays.",
+  "3": "New wall framing for the bathroom.",
+  "8": "New water supply and drain lines, fixtures stay in the same places. Done by a licensed plumber.",
+  "9": "New lighting, GFCI outlet, exhaust fan vented to the outside. Done by a licensed electrician.",
+  "11": "Rigid foam insulation on the block walls, vapour barrier.",
+  "12": "Moisture-resistant drywall on walls and ceiling, bulkhead around the ducts, tape, mud, prime.",
+  "13": "Custom tiled shower about 3 x 3 ft with full waterproofing, mosaic floor and niche. Tile floor. Install vanity, toilet, faucets, shower trim and glass door.",
+  "16": "New door and trim.",
+  "17": "Walls, ceiling and door painted.",
+  "18": "Design and selection meetings, final cleaning and walkthrough with you."
+ },
+ "allow": {
+  "2": "1450",
+  "3": "1500"
+ },
+ "days": {},
+ "ex": {},
+ "pay": [
+  [
+   "After demolition",
+   "10"
+  ],
+  [
+   "Before plumbing and electrical work (if in this job)",
+   "20"
+  ],
+  [
+   "After drywall and waterproofing",
+   "25"
+  ],
+  [
+   "After tile is installed",
+   "25"
+  ],
+  [
+   "On completion and final walkthrough",
+   "20"
+  ]
+ ]
+}
