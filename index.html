@@ -533,6 +533,7 @@ const fresh=()=>({f:{date:new Date().toLocaleDateString('en-CA',{year:'numeric',
 function PAYDEF(){return [['After demolition','10'],['Before plumbing and electrical work (if in this job)','20'],['After drywall and waterproofing','25'],['After tile is installed','25'],['On completion and final walkthrough','20']]}
 let S;try{S=JSON.parse(localStorage.getItem('hs-maker'))}catch(e){}
 if(!S||!S.f)S=fresh();
+try{const h=location.hash;if(h.startsWith('#d=')){let b=h.slice(3).replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';const j=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b),c=>c.charCodeAt(0))));if(j&&j.f){S=Object.assign(fresh(),j);try{localStorage.setItem('hs-maker',JSON.stringify(S))}catch(e){}}history.replaceState(null,'',location.pathname)}}catch(e){}
 if(!S.pay||!S.pay.length||(S.pay[0]&&['Deposit on signing','Start payment: first day, after demolition or first material delivery','Start payment: first day, demolition and first small materials'].includes(S.pay[0][0])))S.pay=PAYDEF();
 S.days=S.days||{};S.ex=S.ex||{};
 Object.keys(S.items||{}).forEach(k=>{S.items[k]=S.items[k].map(l=>l.length===2?[l[0],l[1]?1:'',l[1]?'job':'sq ft',l[1]]:l)});
