@@ -529,9 +529,11 @@ const MAPS='https://maps.app.goo.gl/HwzBPXCAeYMMUZBV6',SITE='https://homestyleti
 const CLIENT=[['project','Project name','Bathroom renovation'],['est','Estimate #',''],['date','Date',''],['valid','Valid until',''],['name','Client name',''],['phone','Client phone',''],['email','Client email',''],['addr','Street address',''],['city','City','']];
 const ALLOW=['Tile, materials per sq ft','Flooring, materials per sq ft','Bathroom fixtures','Shower glass','Kitchen cabinets','Countertop','Light fixtures','Interior doors and handles'];
 const TERMS=[['insurance','Liability insurance (company, if any)'],['reserve','Reserve for surprises ($)'],['selDate','Selections confirmed by'],['rate','Waiting time rate ($/hour)'],['grace','Waiting starts after (hours)'],['hstno','HST number']];
-const fresh=()=>({f:{date:new Date().toLocaleDateString('en-CA',{year:'numeric',month:'short',day:'numeric'}),notinc:'Appliances (we connect them)\nFurniture moving and storage\nMould or asbestos removal\nAnything not listed in this estimate'},on:{},items:{},inc:{},allow:{},days:{},ex:{},pay:[['Deposit on signing',''],['Halfway',''],['On completion','']]});
+const fresh=()=>({f:{date:new Date().toLocaleDateString('en-CA',{year:'numeric',month:'short',day:'numeric'}),notinc:'Appliances (we connect them)\nFurniture moving and storage\nMould or asbestos removal\nAnything not listed in this estimate'},on:{},items:{},inc:{},allow:{},days:{},ex:{},pay:PAYDEF()});
+function PAYDEF(){return [['Start payment: first day, after demolition or first material delivery','5'],['After framing, plumbing and electrical rough-in','25'],['After drywall and waterproofing','25'],['After tile is installed','25'],['On completion and final walkthrough','20']]}
 let S;try{S=JSON.parse(localStorage.getItem('hs-maker'))}catch(e){}
 if(!S||!S.f)S=fresh();
+if(!S.pay||!S.pay.length||(S.pay[0]&&S.pay[0][0]==='Deposit on signing'))S.pay=PAYDEF();
 S.days=S.days||{};S.ex=S.ex||{};
 Object.keys(S.items||{}).forEach(k=>{S.items[k]=S.items[k].map(l=>l.length===2?[l[0],l[1]?1:'',l[1]?'job':'sq ft',l[1]]:l)});
 const save=()=>{try{localStorage.setItem('hs-maker',JSON.stringify(S))}catch(e){}};
@@ -619,7 +621,7 @@ function pages(){
   const ni=(S.f.notinc||'').split('\n').filter(x=>x.trim());
   out.push(`${bg(BG5)}${head()}<h1 class="pt">Your choices and payments</h1>
   ${al.length?`<div class="h2p">Allowances — budgets for things you choose</div><div style="font-size:17px;color:#4A5058">Already in the total. Choose cheaper and you pay less; choose more expensive and you pay only the difference.</div><div class="box">${al.map(x=>`<div class="br"><span>${esc(x[0])}</span><span>${$m(num(x[1]))}</span></div>`).join('')}</div>`:''}
-  <div class="h2p">Payment schedule</div><div class="box">${S.pay.filter(p=>p[0]).map(p=>`<div class="br"><span>${esc(p[0])}</span><span>${num(p[1])}% · ${$m(Math.round(T.t*num(p[1]))/100)}</span></div>`).join('')}</div><div style="font-size:16px;color:#5B616A">Holdback is handled as the Ontario Construction Act requires.</div>
+  <div class="h2p">Payment schedule</div><div class="box">${S.pay.filter(p=>p[0]).map(p=>`<div class="br"><span>${esc(p[0])}</span><span>${num(p[1])}% · ${$m(Math.round(T.t*num(p[1]))/100)}</span></div>`).join('')}</div><div style="font-size:16px;color:#5B616A">No large deposit and nothing to pay on signing. The start payment is about 5%: it matches the work done on the first day or the cost of the starting materials, and you see the receipts. After that you pay only for stages that are finished. Holdback is handled as the Ontario Construction Act requires.</div>
   ${ni.length?`<div class="h2p">Not included</div><ul style="margin:0;padding-left:22px;font-size:18px;line-height:1.6">${ni.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
   <div class="qr"><a href="${MAPS}">${QR.QRMAPS}<span><b>Google reviews</b><br>See our reviews and photos on Google Maps</span></a><a href="${SITE}">${QR.QRSITE}<span><b>Our projects</b><br>homestyletiling.com</span></a></div>
   ${foot(NP-1,'Homestyle Construction · Mississauga, Ontario')}`);
