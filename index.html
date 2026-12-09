@@ -97,7 +97,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 
 <div class="tot"><span>Subtotal <b id="tSub">$0</b></span><span>HST <b id="tHst">$0</b></span><span>Total <b id="tTot">$0</b></span></div>
 
-<div class="card" style="margin-top:14px"><div class="row"><button type="button" class="pri" id="pdf">Save PDF</button><button type="button" id="newE">New estimate</button></div><p class="msg" id="msg"></p></div>
+<div class="card" style="margin-top:14px"><div class="row"><button type="button" class="pri" id="pdf">Make PDF</button><button type="button" class="pri" id="sendPdf" style="display:none">Send PDF</button><button type="button" id="newE">New estimate</button></div><p class="msg" id="msg"></p></div>
 <h2>Preview</h2>
 <div id="pv"></div>
 </div>
@@ -570,7 +570,7 @@ const NEWL=()=>['','','sq ft','','Labour'];
 const sumT=(n,ty)=>(S.items[n]||[]).filter(l=>(l[4]||'Labour')===ty).reduce((a,l)=>a+lineAmt(l),0);
 const days=()=>SEC.filter(s=>S.on[s.n]).reduce((a,s)=>a+num((S.days||{})[s.n]),0);
 function totals(){const w=SEC.filter(s=>S.on[s.n]).reduce((a,s)=>a+secTot(s.n),0),al=Object.values(S.allow).reduce((a,v)=>a+num(v),0),sub=w+al,h=Math.round(sub*13)/100;return{w,al,sub,h,t:sub+h}}
-function upd(){const T=totals();$('tSub').textContent=$m(T.sub);$('tHst').textContent=$m(T.h);$('tTot').textContent=$m(T.t);SEC.forEach(s=>{const e=$('st'+s.n);if(e)e.textContent=S.on[s.n]?$m(secTot(s.n)):''});save();renderPv()}
+function upd(){const sbx=$('sendPdf');if(sbx)sbx.style.display='none';const T=totals();$('tSub').textContent=$m(T.sub);$('tHst').textContent=$m(T.h);$('tTot').textContent=$m(T.t);SEC.forEach(s=>{const e=$('st'+s.n);if(e)e.textContent=S.on[s.n]?$m(secTot(s.n)):''});save();renderPv()}
 document.addEventListener('input',e=>{const d=e.target.dataset;
   if(d.k){(S[d.o||'f'])[d.k]=e.target.value}
   else if(d.al!==undefined)S.allow[d.al]=e.target.value;
@@ -655,7 +655,7 @@ $('pdf').onclick=async()=>{const msg=$('msg');
     const name=`Homestyle_Estimate_${(S.f.est||'').replace(/[^\w-]/g,'')}_${(S.f.name||'client').replace(/[^\w-]/g,'_')}.pdf`;
     const blob=doc.output('blob');
     const file=new File([blob],name,{type:'application/pdf'});
-    if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:name});msg.textContent='PDF ready: '+name;return}catch(x){if(x&&x.name==='AbortError'){msg.textContent='Cancelled.';return}}}
+    if(navigator.canShare&&navigator.canShare({files:[file]})){const sb=$('sendPdf');sb.style.display='';sb.onclick=async()=>{try{await navigator.share({files:[file],title:name});msg.textContent='Sent: '+name}catch(x){msg.textContent=x&&x.name==='AbortError'?'Cancelled.':'Could not open sharing: '+(x&&x.message||x)}};msg.textContent='PDF ready. Tap “Send PDF” to send it (Mail, Messages, WhatsApp…).';sb.scrollIntoView({block:'center'});return}
     const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);msg.textContent='PDF ready: '+name}
   catch(e){msg.textContent='PDF was not saved: '+(e&&e.message||e)}
   finally{host.remove()}};
