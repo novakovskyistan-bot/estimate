@@ -1,0 +1,60 @@
+{
+ "f": {
+  "project": "Basement laundry room repair after water leak",
+  "name": "",
+  "city": "",
+  "date": "Dec 11, 2026",
+  "summary": "Repair of a small basement laundry room, about 6 x 7 ft with a 7 ft ceiling, after a burst copper water line. New mould-resistant walls, ceiling stains sealed and painted, 3 new doors, new baseboard. Full service: all materials, labour and debris removal included.",
+  "notinc": "Plumbing and electrical work\nFurnace work\nWork outside the laundry room\nMould or damage found inside walls or under the floor, unless approved in writing",
+  "reserve": "478.92"
+ },
+ "on": {
+  "2": true,
+  "12": true,
+  "15": true,
+  "16": true,
+  "17": true
+ },
+ "items": {
+  "2": [
+   ["Remove damaged drywall, baseboard, casing and 3 doors, protect furnace, haul away", "182", "sq ft", "3.5", "Labour"]
+  ],
+  "12": [
+   ["Mould-resistant drywall on walls, tape, mud, sand", "11", "hour", "70", "Labour"],
+   ["Mould-resistant drywall 1/2 in. 4 x 8", "6", "each", "20.4", "Material"],
+   ["Joint compound, tape, screws", "1", "job", "38.1", "Material"]
+  ],
+  "15": [
+   ["Lift floating vinyl floor, check slab with moisture meter, reinstall", "3", "hour", "70", "Labour"],
+   ["Install new 5 in. baseboard", "1.5", "hour", "70", "Labour"],
+   ["5 in. primed MDF baseboard, 12 ft", "2", "each", "18", "Material"]
+  ],
+  "16": [
+   ["Install 3 prehung doors with new casing on both sides", "3", "each", "250", "Labour"],
+   ["Prehung interior door", "3", "each", "480", "Material"],
+   ["Primed MDF casing, 80 ft pack", "2", "each", "70.54", "Material"]
+  ],
+  "17": [
+   ["Walls: primer and 2 coats", "132", "sq ft", "1.8", "Labour"],
+   ["Ceiling: seal water stains, 2 coats", "42", "sq ft", "1.65", "Labour"],
+   ["Stain-blocking primer 3.79 L", "1", "each", "119.98", "Material"],
+   ["Wall paint, washable eggshell 3.79 L", "1", "each", "55.16", "Material"],
+   ["Ceiling paint 3.79 L", "1", "each", "57.56", "Material"]
+  ]
+ },
+ "inc": {
+  "2": "Furnace turned off and its return covered during dusty work. All damaged drywall, baseboard, casing and the 3 doors removed and hauled to the dump.",
+  "12": "New mould-resistant drywall on all walls, taped, mudded and sanded, ready for paint.",
+  "15": "Floating vinyl floor lifted, concrete slab checked with a moisture meter, floor reinstalled when dry. New 5 in. baseboard, caulked and painted.",
+  "16": "3 new prehung interior doors with new casing on both sides.",
+  "17": "Water stains on the ceiling sealed with stain-blocking primer, 2 coats of ceiling white. New walls primed and painted 2 coats of washable eggshell."
+ },
+ "allow": {},
+ "days": {},
+ "ex": {},
+ "pay": [
+  ["Before work starts (disposal, protection, first materials)", "10"],
+  ["After drywall is finished", "40"],
+  ["On completion and final walkthrough", "50"]
+ ]
+}
