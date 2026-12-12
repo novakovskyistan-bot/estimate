@@ -12,12 +12,41 @@
  },
  "items": {
   "13": [
-   ["Waterproofing, walls and floors, both showers (as required)", "179", "sq ft", "3", "Labour"],
-   ["Wall tile to 96 in., both showers (Bath 1: 83 sq ft, Bath 2: 68 sq ft)", "151", "sq ft", "18", "Labour"],
-   ["Shower floor: membrane, heat wire in membrane, tile sloped to linear drain", "2", "each", "550", "Labour"],
-   ["Curb: build-up and tile, mitered edges", "2", "each", "250", "Labour"],
-   ["Install shower jamb on curb", "2", "each", "100", "Labour"],
-   ["Mitered niche, Bathroom 2", "1", "each", "250", "Labour"]
+   [
+    "Waterproofing, walls and floors, both showers (as required)",
+    "179",
+    "sq ft",
+    "4",
+    "Labour"
+   ],
+   [
+    "Wall tile to 96 in., both showers (Bath 1: 83 sq ft, Bath 2: 68 sq ft)",
+    "151",
+    "sq ft",
+    "12",
+    "Labour"
+   ],
+   [
+    "Shower floor: membrane, heat wire in membrane, tile sloped to linear drain",
+    "2",
+    "each",
+    "550",
+    "Labour"
+   ],
+   [
+    "Curb: build-up and tile, mitered edges",
+    "2",
+    "each",
+    "1000",
+    "Labour"
+   ],
+   [
+    "Mitered niche, Bathroom 2",
+    "1",
+    "each",
+    "600",
+    "Labour"
+   ]
   ]
  },
  "inc": {
@@ -27,8 +56,17 @@
  "days": {},
  "ex": {},
  "pay": [
-  ["After waterproofing", "30"],
-  ["After tile is installed", "50"],
-  ["After grout, clean-up and final walkthrough", "20"]
+  [
+   "After waterproofing",
+   "30"
+  ],
+  [
+   "After tile is installed",
+   "50"
+  ],
+  [
+   "After grout, clean-up and final walkthrough",
+   "20"
+  ]
  ]
 }
