@@ -4,7 +4,7 @@
   "name": "Dean - Kitchen Crafters",
   "city": "",
   "date": "Dec 11, 2026",
-  "summary": "Labour to tile 2 shower enclosures with curbs, from Kitchen Crafters drawings (Dean House Vanities, Dec 11, 2026). Bathroom 1: shower 32 x 60 in., tile on 3 walls to 96 in. Bathroom 2: shower 72 x 30 in., tile on 2 walls to 96 in., mitered niche. Floors sloped to linear drain. All tile and setting materials are supplied by Kitchen Crafters and are on site. This is an approximate price for reference. The final price may be lower after we see the site. Let us know what you would like to change.",
+  "summary": "Labour to tile 2 shower enclosures, from Kitchen Crafters drawings (Dean House Vanities, Dec 11, 2026). Bathroom 1: shower 32 x 60 in. with pre-made curb, tile on 3 walls to 96 in. Bathroom 2: shower 72 x 30 in., tile on 2 walls to 96 in., mitered niche. Floors sloped to linear drain. All tile and setting materials are supplied by Kitchen Crafters and are on site. This is an approximate price for reference. The final price may be lower after we see the site. Let us know what you would like to change.",
   "notinc": "Tile, mortar, grout, silicone, waterproofing, membrane and heat wire (supplied by Kitchen Crafters)\nThermostat and electrical connection of heat wire (licensed electrician)\nPlumbing, drain and valve installation\nShower glass supply and installation\nBathroom floor tile outside the showers (priced per sq ft if added)\nRepair of walls or subfloor found damaged or out of level, unless approved in writing"
  },
  "on": {
@@ -34,10 +34,10 @@
     "Labour"
    ],
    [
-    "Curb: build-up and tile, mitered edges",
-    "2",
+    "Install pre-made one-piece curb 60 in., Bathroom 1",
+    "1",
     "each",
-    "1000",
+    "250",
     "Labour"
    ],
    [
@@ -50,7 +50,7 @@
   ]
  },
  "inc": {
-  "13": "Waterproofing of shower walls and floors as required. Membrane on floor with heat wire set in the membrane. Wall and floor tile with mitered niche and curbs. Shower jamb installed on curb. Grout, grout haze cleaned. Daily clean-up of all materials, garbage in provided bags and in the bin in the garage. Home is occupied: all dusty cutting is done outside."
+  "13": "Waterproofing of shower walls and floors as required. Membrane on floor with heat wire set in the membrane. Wall and floor tile with mitered niche. Pre-made curb installed. Shower jamb installed on curb. Grout, grout haze cleaned. Daily clean-up of all materials, garbage in provided bags and in the bin in the garage. Home is occupied: all dusty cutting is done outside."
  },
  "allow": {},
  "days": {},
