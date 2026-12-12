@@ -1,0 +1,34 @@
+{
+ "f": {
+  "project": "Tile installation, 2 shower enclosures (labour only)",
+  "name": "Dean - Kitchen Crafters",
+  "city": "",
+  "date": "Dec 11, 2026",
+  "summary": "Labour to tile 2 shower enclosures with curbs, from Kitchen Crafters drawings (Dean House Vanities, Dec 11, 2026). Bathroom 1: shower 32 x 60 in., tile on 3 walls to 96 in. Bathroom 2: shower 72 x 30 in., tile on 2 walls to 96 in., mitered niche. Floors sloped to linear drain. All tile and setting materials are supplied by Kitchen Crafters and are on site.",
+  "notinc": "Tile, mortar, grout, silicone, waterproofing, membrane and heat wire (supplied by Kitchen Crafters)\nThermostat and electrical connection of heat wire (licensed electrician)\nPlumbing, drain and valve installation\nShower glass supply and installation\nBathroom floor tile outside the showers (priced per sq ft if added)\nRepair of walls or subfloor found damaged or out of level, unless approved in writing"
+ },
+ "on": {
+  "13": true
+ },
+ "items": {
+  "13": [
+   ["Waterproofing, walls and floors, both showers (as required)", "179", "sq ft", "3", "Labour"],
+   ["Wall tile to 96 in., both showers (Bath 1: 83 sq ft, Bath 2: 68 sq ft)", "151", "sq ft", "18", "Labour"],
+   ["Shower floor: membrane, heat wire in membrane, tile sloped to linear drain", "2", "each", "550", "Labour"],
+   ["Curb: build-up and tile, mitered edges", "2", "each", "250", "Labour"],
+   ["Install shower jamb on curb", "2", "each", "100", "Labour"],
+   ["Mitered niche, Bathroom 2", "1", "each", "250", "Labour"]
+  ]
+ },
+ "inc": {
+  "13": "Waterproofing of shower walls and floors as required. Membrane on floor with heat wire set in the membrane. Wall and floor tile with mitered niche and curbs. Shower jamb installed on curb. Grout, grout haze cleaned. Daily clean-up of all materials, garbage in provided bags and in the bin in the garage. Home is occupied: all dusty cutting is done outside."
+ },
+ "allow": {},
+ "days": {},
+ "ex": {},
+ "pay": [
+  ["After waterproofing", "30"],
+  ["After tile is installed", "50"],
+  ["After grout, clean-up and final walkthrough", "20"]
+ ]
+}
